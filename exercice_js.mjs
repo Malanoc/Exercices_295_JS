@@ -140,6 +140,11 @@ for (let i = 1; i <= 9; i++) {
     console.log(ligne);
 }
 
+// Autre option qui utilise un string et repeat
+for (let i = 1; i <= 9; i++) {
+    console.log(String(i).repeat(i))
+}
+
 
 // ============================================================
 // 3. Calculatrice
@@ -252,7 +257,7 @@ import dayjs from "dayjs";
 const Person = {
     nom: "Schilter",
     prenom: "Marc",
-    dateNaissance: "1900-01-01",
+    dateNaissance: "29-10-1993",
     pouvoir: "immortel"
 };
 
